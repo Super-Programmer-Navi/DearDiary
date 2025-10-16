@@ -1,0 +1,15 @@
+# Dependency directories
+node_modules/
+vendor/
+venv/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor files
+.idea/
+.vscode/
+.vs/
+
+wins.text
